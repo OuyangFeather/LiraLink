@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="LiraLink — 把电脑的算力带到手边。Windows 主机、Android 客户端、IPv6 直连与电脑控制端实时遥测。">
+  <title>LiraLink · 把电脑，带到手边</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="nav shell">
+    <a class="brand" href="index.html" aria-label="LiraLink 首页"><span class="mark">L</span><span>Lira<span>Link</span></span></a>
+    <nav><a href="#features">能力</a><a href="#start">开始使用</a><a class="navdl" href="#downloads">下载</a><details class="more"><summary>更多</summary><div class="more-menu"><a href="support.html">打赏支持 <span>♡</span></a><a href="https://github.com/OuyangFeather/LiraLink">GitHub 仓库 <span>↗</span></a></div></details></nav>
+  </header>
+  <main>
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> WINDOWS → ANDROID · 低延迟串流</div>
+        <h1>把电脑的算力，<br><em>带到手边。</em></h1>
+        <p class="lead">LiraLink 让 Windows 游戏 PC 成为随身主机。手机上的手指、手柄与视线，实时抵达远方的桌面与游戏。支持硬件编码、IPv6 直连与电脑控制端真实性能遥测。</p>
+        <div class="actions"><a class="btn primary" href="#downloads">下载 LiraLink <span>↓</span></a><a class="btn quiet" href="https://github.com/OuyangFeather/LiraLink/releases/latest">最新发布 <span>↗</span></a></div>
+        <div class="tiny">硬件 NVENC · IPv6 直连 · 页面内连接确认 · 版本 2.1</div>
+      </div>
+      <aside class="lookup card">
+        <div class="cardtop"><span class="dot"></span> 立即开始</div>
+        <h2>你的电脑，<br>随时在手边。</h2>
+        <p>下载 Windows 主机程序安装到电脑，再安装 Android 客户端。跨网络使用需要电脑和手机都能访问 IPv6，并由路由器允许 Sunshine 端口入站。</p>
+        <div class="actions" style="margin:22px 0 0;flex-direction:column"><a class="btn primary" href="https://github.com/OuyangFeather/LiraLink/releases/latest/download/LiraLink-Setup-IPv6.exe">下载 Windows 安装程序 <span>↓</span></a><a class="btn quiet" href="https://github.com/OuyangFeather/LiraLink/releases/latest/download/LiraLink-Android-2.1.apk">下载 Android APK <span>↓</span></a></div>
+        <div class="result" style="margin-top:16px"><span class="hint">Windows 10/11 x64 · Android 5+ · 完全离线安装，不依赖独立目录服务器</span></div>
+      </aside>
+    </section>
+    <section id="features" class="section shell">
+      <div class="kicker">少一点设置，多一点游戏</div>
+      <h2 class="section-title">远，但不妥协。</h2>
+      <div class="grid">
+        <article class="feature"><div class="num">01</div><h3>IPv6 直连，不要目录服务器</h3><p>主机界面直接显示 IPv6 直连地址。手机在5G或其他 Wi-Fi下添加即可连接，无需再维护一台查码服务器。</p></article>
+        <article class="feature"><div class="num">02</div><h3>硬件编码，保留游戏画质</h3><p>RTX 4060 使用专用 NVENC；保留720p到4K、30/60/120FPS与最高600Mbps能力。低开销优化不靠强制降低画质和帧率。</p></article>
+        <article class="feature"><div class="num">03</div><h3>电脑也能控制另一台电脑</h3><p>复用 Moonlight-Qt 开源客户端与内核。控制端实时显示实际 FPS、分辨率、网络 RTT、解码耗时与帧级丢帧，并明确区分估算与不可用指标。</p></article>
+      </div>
+    </section>
+    <section id="start" class="section split shell">
+      <div><div class="kicker">三步开始</div><h2 class="section-title">从开机，到大屏。</h2><p class="muted">Windows 10/11 x64 · Android 5+ · 支持 NVIDIA NVENC</p></div>
+      <ol class="steps">
+        <li><span>1</span><div><b>安装并运行 Windows 主机</b><small>安装程序可点「浏览其他磁盘…」选择 D/E 等目录，自动创建桌面快捷方式。</small></div></li>
+        <li><span>2</span><div><b>在手机安装 LiraLink APK</b><small>同一 Wi-Fi 可直接连接；跨网络复制主机页面上的 IPv6 地址，在手机点＋添加。</small></div></li>
+        <li><span>3</span><div><b>连接，开始你的游戏</b><small>首次新连接由电脑端页面内确认；画质、帧率和码率由手机选择。</small></div></li>
+      </ol>
+    </section>
+    <section id="downloads" class="section download shell">
+      <div><div class="kicker"> DOWNLOADS / 2.1</div><h2 class="section-title">准备好你的下一块屏幕。</h2></div>
+      <div class="dlrow">
+        <a href="https://github.com/OuyangFeather/LiraLink/releases/latest/download/LiraLink-Android-2.1.apk" class="downloadcard"><span class="os">ANDROID</span><b>LiraLink 手机客户端</b><small>APK · 统一版 2.1 build439 · 约 15 MB ↗</small></a>
+        <a href="https://github.com/OuyangFeather/LiraLink/releases/latest/download/LiraLink-Setup-IPv6.exe" class="downloadcard"><span class="os">WINDOWS</span><b>LiraLink IPv6 直连主机</b><small>安装程序 EXE · 可选安装目录 · 自动桌面快捷方式 ↗</small></a>
+      </div>
+      <p class="tiny">下载由 GitHub Releases 提供。校验值见 Release 页面与项目 <a href="https://github.com/OuyangFeather/LiraLink#校验值">README</a>。Windows 安装程序目前未购买商业代码签名证书，SmartScreen 可能提示未知发布者；请确认文件哈希。</p>
+    </section>
+    <section class="section shell" style="padding-top:20px">
+      <div class="kicker">透明说明</div><h2 class="section-title" style="font-size:36px">能验证的，与不能验证的。</h2>
+      <div class="grid">
+        <article class="feature"><h3>实测数据</h3><p>Moonlight-Qt 每秒性能叠层：FPS、分辨率、RTT、主机处理/解码耗时、下行帧级丢帧。通过只读读取当前串流实例得到，不显示猜测值。</p></article>
+        <article class="feature"><h3>估算数据</h3><p>上/下行带宽是整机活动网卡峰值估算，包含其他应用流量，并不是 Moonlight 独占吞吐量。</p></article>
+        <article class="feature"><h3>不可用数据</h3><p>UDP包丢率和上行丢包率没有可靠来源，界面明确显示不可用。帧级丢帧不等于UDP包丢率。</p></article>
+      </div>
+      <p class="tiny" style="margin-top:22px">第三方组件：Moonlight-Qt 6.1.0（GPL）、Sunshine、Virtual Display Driver。详细声明随 Windows 包提供。</p>
+    </section>
+  </main>
+  <footer class="shell foot"><span>© LiraLink</span><a href="https://github.com/OuyangFeather/LiraLink">GitHub</a><span>Built for low latency.</span></footer>
+</body>
+</html>
