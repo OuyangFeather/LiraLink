@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="支持 LiraLink 的持续开发。">
+  <title>打赏支持 · LiraLink</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <style>
+    .support-hero{padding:72px 0 52px;display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center;min-height:510px}
+    .support-hero h1{font-size:clamp(48px,6vw,82px);line-height:1.06;letter-spacing:-4px;margin:20px 0}.support-hero h1 em{font-family:Georgia,"Times New Roman",serif;color:var(--green);font-weight:400}
+    .support-hero .lead{max-width:560px}.heart-line{display:flex;align-items:center;gap:11px;color:#73877d;font-size:12px;margin-top:27px}.heart{width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:#f6ded4;color:#ad5b43;font-size:15px}
+    .promise{border:1px solid var(--line);border-radius:28px;background:rgba(255,253,248,.72);padding:31px}.promise .small-title{font:700 10px Consolas,monospace;letter-spacing:1.8px;color:#487567}.promise h2{font-size:25px;letter-spacing:-.7px;margin:16px 0 20px}.promise ul{list-style:none;margin:0;padding:0}.promise li{display:flex;gap:13px;padding:15px 0;border-bottom:1px solid #e6e5da;font-size:13px;color:#516860;line-height:1.7}.promise li:last-child{border:0;padding-bottom:0}.promise li b{display:block;color:#243f36;font-size:14px}.promise li i{font:700 11px Consolas,monospace;color:#b47a62;font-style:normal;padding-top:2px}
+    .donation{padding:30px 0 80px}.donation-wrap{border-top:1px solid var(--line);padding-top:55px;display:grid;grid-template-columns:.78fr 1.22fr;gap:55px;align-items:start}.donation h2{font-size:clamp(33px,3.5vw,47px);line-height:1.15;letter-spacing:-2px;margin:13px 0 17px}.donation p{font-size:14px;line-height:1.85;color:#64776e}
+    #channels{display:flex;flex-direction:column;gap:16px}.paycard{border:1px solid #d6dfd2;border-radius:22px;background:var(--card);padding:20px;display:grid;grid-template-columns:auto 1fr;gap:23px;align-items:center}.paycard img{width:184px;height:184px;object-fit:contain;border-radius:14px;background:#f4f4ec}.paycard h3{font-size:19px;margin:0 0 8px;letter-spacing:-.3px}.paycard p{margin:0;font-size:12px;line-height:1.8;color:#667d73}.paycard a{display:inline-flex;margin-top:13px;border-radius:99px;background:var(--ink);padding:10px 18px;color:white;font-size:12px;font-weight:650}.paylink{padding:27px;align-items:center}.paylink .arrow{font-size:26px;color:#2a6b57}.empty{border:1px dashed #bbcabc;background:#f0f5eb;border-radius:22px;padding:30px;color:#496359;font-size:14px;line-height:1.85}.empty b{display:block;font-size:19px;color:#25483c;margin-bottom:8px}.empty small{display:block;color:#73877d;font-size:11px;margin-top:10px}
+    .thanks{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.thanks span{font-size:11px;padding:8px 13px;border:1px solid #ccd8c9;border-radius:99px;color:#47695b;background:rgba(255,253,248,.46)}
+    .soft-note{margin-top:36px;border-left:2px solid #b99b73;padding-left:18px;font-size:12px;line-height:1.8;color:#77857c}
+    @media(max-width:850px){.support-hero,.donation-wrap{grid-template-columns:1fr;gap:26px}.support-hero{padding-top:40px}.support-hero h1{letter-spacing:-2.7px}.paycard{grid-template-columns:1fr}.paycard img{width:100%;max-width:230px;height:auto;aspect-ratio:1}}
+  </style>
+</head>
+<body>
+  <header class="nav shell">
+    <a class="brand" href="index.html" aria-label="LiraLink 首页"><span class="mark">L</span><span>Lira<span>Link</span></span></a>
+    <nav><a href="index.html#features">能力</a><a href="index.html#start">开始使用</a><a class="navdl" href="index.html#downloads">下载</a><details class="more"><summary>更多</summary><div class="more-menu"><a href="support.html">打赏支持 <span>♡</span></a><a href="https://github.com/OuyangFeather/LiraLink">GitHub 仓库 <span>↗</span></a></div></details></nav>
+  </header>
+  <main>
+    <section class="support-hero shell">
+      <div><div class="kicker"> SUPPORT LIRALINK / 打赏支持</div><h1 id="supportTitle">让好用的工具，<br><em>继续打磨。</em></h1><p class="lead" id="supportIntro">LiraLink 目前由我独立开发和维护。你的心意会用于服务器、测试设备和下一次更新。</p><div class="heart-line"><span class="heart">♡</span> 每一份支持，都会被认真用在 LiraLink 上。</div></div>
+      <aside class="promise"><div class="small-title">WHAT YOUR SUPPORT DOES</div><h2>你的支持，去向哪里？</h2><ul><li><i>01</i><div><b>让主机一直在线的服务器</b>目录服务、隧道与公网连通都需要持续维护。</div></li><li><i>02</i><div><b>多显卡、多设备的测试</b>让 Intel、NVIDIA 和不同手机都能稳定串流。</div></li><li><i>03</i><div><b>一点一点把体验做好</b>修复问题、打磨界面、减少每次连接前的设置。</div></li></ul></aside>
+    </section>
+    <section class="donation"><div class="donation-wrap shell"><div><div class="kicker"> SAY THANKS / 心意</div><h2>随心打赏，<br>不打赏也能正常用。</h2><p>打赏不是购买功能，也不会解锁更高画质或优先通道。LiraLink 的正常连接和后续更新，不会因为是否打赏而区别对待。</p><div class="thanks"><span>感谢你的鼓励</span><span>完全自愿</span><span>不影响软件功能</span></div><p class="soft-note">安全提醒：请只从 LiraLink 官方网站打开打赏渠道，并在付款前确认收款人信息。本站不会向你索取密码、验证码或远程控制权限。</p></div><div><div id="channels"><div class="empty"><b>正在准备打赏方式</b><span id="supportMessage">打赏方式正在准备中。感谢你愿意支持 LiraLink。</span><small>页面已就绪；配置官方收款渠道后会显示在这里。</small></div></div></div></div></section>
+  </main>
+  <footer class="shell foot"><span>© LiraLink</span><a href="index.html">返回 LiraLink 首页 →</a><span>感谢每一份支持。</span></footer>
+  <script>
+    (async function(){
+      try{
+        var r=await fetch('support-config.json',{cache:'no-store'});var cfg=await r.json();
+        if(cfg.title)document.getElementById('supportTitle').innerHTML=esc(cfg.title).replace(/，/g,'，<br>');
+        if(cfg.intro)document.getElementById('supportIntro').textContent=cfg.intro;
+        if(cfg.message)document.getElementById('supportMessage').textContent=cfg.message;
+        var channels=Array.isArray(cfg.channels)?cfg.channels.filter(function(c){return c&&c.enabled!==false; }):[];
+        if(!channels.length)return;
+        document.getElementById('channels').innerHTML=channels.map(function(c){
+          var name=esc(c.name||'打赏 LiraLink'),note=esc(c.note||''),url=safeUrl(c.url),img=safeUrl(c.image);
+          if(img)return '<article class="paycard">'+(img?'<img src="'+img+'" alt="'+esc(c.name||'收款码')+'">':'')+'<div><h3>'+name+'</h3><p>'+note+'</p>'+(url?'<a href="'+url+'" target="_blank" rel="noopener noreferrer">打开打赏渠道 ↗</a>':'')+'</div></article>';
+          return '<article class="paycard paylink"><div class="arrow">↗</div><div><h3>'+name+'</h3><p>'+note+'</p>'+(url?'<a href="'+url+'" target="_blank" rel="noopener noreferrer">前往打赏 ↗</a>':'')+'</div></article>';
+        }).join('');
+      }catch(e){}
+      function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+      function safeUrl(s){s=String(s||'');return /^(https:\/\/|\/support\/|\/[A-Za-z0-9._\/-]+$)/.test(s)?esc(s):'';}
+    })();
+  </script>
+</body>
+</html>
